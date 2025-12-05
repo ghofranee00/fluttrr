@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "550162301489",
+    "project_id": "wordmaster-app-94f6d",
+    "storage_bucket": "wordmaster-app-94f6d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:550162301489:android:0592c41cc19f95d5590b10",
+        "android_client_info": {
+          "package_name": "com.wordmaster.word_master"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDck66ymwOu-Jy16bMyWs2VA85808OVqrk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
